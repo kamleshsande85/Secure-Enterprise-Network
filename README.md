@@ -22,9 +22,6 @@ The lab focuses on securing access ports, preventing rogue DHCP servers, mitigat
 
 ## 🏗️ Network Topology
 
-```
-```
-
 ![Topology Diagram](./Screenshots/Topology-Network/network-topology-main.png)
 
 ---
